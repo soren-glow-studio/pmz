@@ -1,3 +1,6 @@
+/* Polices servies par le site (Bodoni Moda et Jost, licence libre OFL) */
+@font-face{font-family:"Bodoni Moda";font-weight:400 600;font-display:swap;src:url(polices/bodoni.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-weight:400 600;font-display:swap;src:url(polices/jost.woff2) format("woff2")}
 /* PMZ, Un Petit Moment Zen. Laque bordeaux, poudre, plâtre. Didot + Jost. */
 :root{
   color-scheme:light;
@@ -472,3 +475,20 @@ html:has(.visionneuse[open]){overflow:hidden}
 .badges .mot b{font-size:21px}
 @media(max-width:700px){.badges{gap:12px 10px;justify-content:space-between;margin-top:24px}.badges li{gap:5px}.badges li>svg{height:42px;width:19px}.badges b{font-size:22px}.badges .mot b{font-size:17px}.badges small{font-size:14px}}
 @media(max-width:360px){.badges{justify-content:flex-start}}
+
+/* Mots recherchés, en petit au-dessus des grands titres */
+h1 .sur{display:block;font:400 clamp(18px,1.5vw,22px)/1.3 var(--texte);letter-spacing:0;color:#e2bd8f;margin-bottom:clamp(12px,1.3vw,20px)}
+.ouverture picture{display:contents}
+@media(max-width:700px){.ouverture .photo img{object-position:50% 40%}}
+
+/* Questions */
+.questions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:36px 6vw;align-items:start}
+.questions details{border-top:1px solid #3b0d1433}.questions details:last-child{border-bottom:1px solid #3b0d1433}
+.questions summary{display:flex;justify-content:space-between;gap:24px;align-items:center;cursor:pointer;list-style:none;padding:22px 0;font:500 21px/1.35 var(--texte)}
+.questions summary::-webkit-details-marker{display:none}
+.questions summary::after{content:"";flex:none;width:11px;height:11px;border:solid var(--laque);border-width:0 1.5px 1.5px 0;rotate:45deg;translate:-4px -3px;transition:rotate .3s var(--douce)}
+.questions details[open] summary::after{rotate:225deg;translate:-4px 3px}
+.questions details p{margin:0;padding:0 40px 26px 0;max-width:58ch}
+@media(max-width:980px){.questions{grid-template-columns:minmax(0,1fr)}}
+.vernissage h1 .sur{margin-left:.35em}
+@media(max-width:700px){.ouverture h1 .sur{color:#fbeee8;text-shadow:0 1px 14px #22070bcc}}
