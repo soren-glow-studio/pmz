@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://soren-glow-studio.github.io/pmz/sitemap.xml
